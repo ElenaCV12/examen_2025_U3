@@ -1,0 +1,113 @@
+
+@media (max-width: 991px) {
+
+    .deslizar {
+        width: 70%; 
+    }
+
+
+    .logo figure img {
+        width: 150px;
+        height: auto;
+    }
+    
+
+    .contenido_carousel {
+        flex-wrap: wrap; 
+    }
+}
+
+@media (max-width: 768px) {
+    
+
+    .menu {
+        flex-direction: column; 
+        padding-bottom: 20px;
+    }
+
+    .submenu ul {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .submenu a {
+        font-size: 18px; 
+    }
+
+
+    .deslizar {
+        width: 95%; 
+    }
+
+    .texto1 h2 {
+        font-size: 18px;
+    }
+
+    .texto1 span {
+        font-size: 16px;
+    }
+    
+    .imagen1 {
+        height: 300px; 
+    }
+
+
+    .informacion {
+        flex-direction: column; 
+    }
+
+    .slidet {
+        width: 100%; 
+        padding: 40px 20px; 
+    }
+
+    .ctn1 {
+        flex-direction: column;
+    }
+
+    .subctn {
+        width: 100%; 
+        margin-bottom: 30px;
+    }
+    
+    .texto2 {
+        width: 90%;
+    }
+
+
+    .contenido_carousel {
+        flex-direction: column; 
+        align-items: center;    
+    }
+    
+    .tarjeta-item {
+        width: 100%;      
+        max-width: 350px;  
+    }
+
+
+    .galeria-grid {
+        grid-template-columns: 1fr; 
+    }
+    
+    .galeria-grid a {
+        height: 200px; 
+    }
+
+    .ctn_acordeon {
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    
+    .ctn_acordeon h3 {
+        font-size: 24px;
+    }
+
+
+    .ctn_dentro {
+        width: 95%;
+        padding: 20px;
+    }
+}
